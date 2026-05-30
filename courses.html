@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses | SR College  of Hotel Management & Catering Technology</title>
+    <meta name="description" content="Explore premium hospitality courses at SR College . Diploma, Advanced Diploma, and PG Diploma in Hotel Management with 100% placement assistance.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="courses.css">
+<base target="_blank">
+</head>
+<body>
+
+    <!-- ============================================
+         PAGE LOADER
+         ============================================ -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-content">
+            <div class="loader-icon">
+                <i class="fas fa-crown"></i>
+            </div>
+            <div class="loader-text">SR College </div>
+            <div class="loader-subtext">Our Courses</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================
+         NAVIGATION
+         ============================================ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-emblem">
+                    <img src="assests/WhatsApp Image 2026-05-13 at 5.12.27 AM.jpeg" alt="College Logo" class="college-logo">
+                </div>
+                <div class="logo-text">
+                    <span class="logo-main">SR College </span>
+                    <span class="logo-sub">Hotel Management</span>
+                </div>
+            </a>
+
+        <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href=index.html class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href=about.html class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href=courses.html class="nav-link">Courses</a>
+                </li>
+                <li class="nav-item">
+                    <a href=placements.html class="nav-link">Placements</a>
+                </li>
+                <li class="nav-item">
+                    <a href=admissions.html class="nav-link">Admissions</a>
+                </li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-gold">Apply Now</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============================================
+         HERO SECTION
+         ============================================ -->
+    <section class="hero courses-hero" id="home">
+        <div class="hero-slider" id="heroSlider">
+            <div class="hero-slide active" style="background-image: url('assests/IMG_3860.jpeg');"></div>
+            <div class="hero-slide" style="background-image: url('assests/IMG_3987.jpeg');"></div>
+            <div class="hero-slide" style="background-image: url('assests/IMG_3989.jpeg');"></div>
+            <div class="hero-slide" style="background-image: url('assests/IMG_3984.jpeg');"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-vignette"></div>
+
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Industry-Focused Hospitality Education</span>
+            </div>
+            <h1 class="hero-title">
+                Our Hospitality<br>
+                <span class="gold-text">Courses</span>
+            </h1>
+            <p class="hero-subtitle">
+                Transform your passion for hospitality into a world-class career. Our meticulously designed programs 
+                combine theoretical excellence with hands-on practical training, preparing you for leadership roles 
+                in the global hospitality industry.
+            </p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-gold btn-lg">
+                    <i class="fas fa-file-signature"></i>
+                    Apply Now
+                </a>
+                <a href="#" class="btn btn-outline btn-lg" onclick="alert('Brochure download coming soon!'); return false;">
+                    <i class="fas fa-download"></i>
+                    Download Brochure
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-scroll">
+            <div class="scroll-indicator">
+                <span>Explore Courses</span>
+                <div class="scroll-line"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         MAIN COURSES SECTION
+         ============================================ -->
+    <section class="courses-main-section" id="courses">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Programs Offered</span>
+                <h2 class="section-title">Premium <span class="gold-text">Hospitality Programs</span></h2>
+                <p class="section-subtitle">Choose from our industry-recognized diploma programs designed to launch your hospitality career.</p>
+            </div>
+
+            <div class="courses-grid">
+                <!-- Course 1: Diploma in Hotel Management -->
+                <div class="course-card reveal">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Diploma in Hotel Management">
+                        <div class="course-badge"></div>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-header">
+                            <h3>Diploma in Hotel Management</h3>
+                            <span class="course-code">DHM</span>
+                        </div>
+                        <p class="course-desc">
+                            A foundational hospitality program designed for students who want to build a successful career in the hotel and hospitality industry. The course focuses on practical skills, customer service, food production, housekeeping, front office operations, and hospitality management.
+                        </p>
+
+                        <div class="course-meta">
+                            <div class="meta-item">
+                                <i class="fas fa-clock"></i>
+                                <span><strong>Duration:</strong> 1 Year</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-user-graduate"></i>
+                                <span><strong>Eligibility:</strong> 10th / Intermediate</span>
+                            </div>
+                        </div>
+
+                        <div class="course-details">
+                            <h4><i class="fas fa-book-open"></i> Training Includes</h4>
+                            <ul class="detail-list">
+                                <li><i class="fas fa-check"></i> Food Production</li>
+                                <li><i class="fas fa-check"></i> Front Office Operations</li>
+                                <li><i class="fas fa-check"></i> Housekeeping</li>
+                                <li><i class="fas fa-check"></i> Food & Beverage Service</li>
+                                <li><i class="fas fa-check"></i> Communication Skills</li>
+                                <li><i class="fas fa-check"></i> Hospitality Grooming</li>
+                            </ul>
+                        </div>
+
+                        <div class="course-careers">
+                            <h4><i class="fas fa-briefcase"></i> Career Opportunities</h4>
+                            <div class="career-tags">
+                                <span>Front Office Executive</span>
+                                <span>Hotel Supervisor</span>
+                                <span>Restaurant Executive</span>
+                                <span>Guest Service Associate</span>
+                                <span>Hospitality Staff</span>
+                            </div>
+                        </div>
+
+                        <div class="course-actions">
+                            <a href="#contact" class="btn btn-gold">
+                                <i class="fas fa-file-signature"></i>
+                                Apply Now
+                            </a>
+                            <button class="btn btn-outline btn-learn" data-course="dhm">
+                                <i class="fas fa-info-circle"></i>
+                                Learn More
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 2: Advanced Diploma in Hotel Management -->
+                <div class="course-card reveal">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Advanced Diploma in Hotel Management">
+                        
+                    </div>
+                    <div class="course-content">
+                        <div class="course-header">
+                            <h3>Advanced Diploma in Hotel Management</h3>
+                            <span class="course-code">ADHM</span>
+                        </div>
+                        <p class="course-desc">
+                            An advanced hospitality program focused on professional hotel operations, luxury hospitality management, culinary training, leadership skills, and international hospitality standards. The course prepares students for higher-level hospitality careers and management roles.
+                        </p>
+
+                        <div class="course-meta">
+                            <div class="meta-item">
+                                <i class="fas fa-clock"></i>
+                                <span><strong>Duration:</strong> 1 Year</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-user-graduate"></i>
+                                <span><strong>Eligibility:</strong> Intermediate / Equivalent</span>
+                            </div>
+                        </div>
+
+                        <div class="course-details">
+                            <h4><i class="fas fa-book-open"></i> Training Includes</h4>
+                            <ul class="detail-list">
+                                <li><i class="fas fa-check"></i> Advanced Culinary Arts</li>
+                                <li><i class="fas fa-check"></i> Luxury Hotel Operations</li>
+                                <li><i class="fas fa-check"></i> Hospitality Leadership</li>
+                                <li><i class="fas fa-check"></i> Event Management</li>
+                                <li><i class="fas fa-check"></i> Industrial Training</li>
+                                <li><i class="fas fa-check"></i> Customer Relationship Management</li>
+                            </ul>
+                        </div>
+
+                        <div class="course-careers">
+                            <h4><i class="fas fa-briefcase"></i> Career Opportunities</h4>
+                            <div class="career-tags">
+                                <span>Hotel Operations Executive</span>
+                                <span>F&B Manager</span>
+                                <span>Hospitality Supervisor</span>
+                                <span>Event Coordinator</span>
+                                <span>Cruise Hospitality Staff</span>
+                            </div>
+                        </div>
+
+                        <div class="course-actions">
+                            <a href="#contact" class="btn btn-gold">
+                                <i class="fas fa-file-signature"></i>
+                                Apply Now
+                            </a>
+                            <button class="btn btn-outline btn-learn" data-course="adhm">
+                                <i class="fas fa-info-circle"></i>
+                                Learn More
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 3: Post Graduation Diploma in Hotel Management -->
+                <div class="course-card reveal">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="PG Diploma in Hotel Management">
+                        
+                    </div>
+                    <div class="course-content">
+                        <div class="course-header">
+                            <h3>Post Graduation Diploma in Hotel Management</h3>
+                            <span class="course-code">PGDHM</span>
+                        </div>
+                        <p class="course-desc">
+                            A specialized postgraduate diploma program designed for graduates who want advanced knowledge and managerial expertise in hospitality and hotel administration. The course emphasizes leadership, international hospitality practices, business communication, and hotel management strategies.
+                        </p>
+
+                        <div class="course-meta">
+                            <div class="meta-item">
+                                <i class="fas fa-clock"></i>
+                                <span><strong>Duration:</strong> 1 Year</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-user-graduate"></i>
+                                <span><strong>Eligibility:</strong> Any Graduation Degree</span>
+                            </div>
+                        </div>
+
+                        <div class="course-details">
+                            <h4><i class="fas fa-book-open"></i> Training Includes</h4>
+                            <ul class="detail-list">
+                                <li><i class="fas fa-check"></i> Hotel Administration</li>
+                                <li><i class="fas fa-check"></i> Hospitality Marketing</li>
+                                <li><i class="fas fa-check"></i> International Hotel Management</li>
+                                <li><i class="fas fa-check"></i> Strategic Operations</li>
+                                <li><i class="fas fa-check"></i> Leadership & Management</li>
+                                <li><i class="fas fa-check"></i> Internship & Industry Exposure</li>
+                            </ul>
+                        </div>
+
+                        <div class="course-careers">
+                            <h4><i class="fas fa-briefcase"></i> Career Opportunities</h4>
+                            <div class="career-tags">
+                                <span>Hotel Manager</span>
+                                <span>Hospitality Consultant</span>
+                                <span>Operations Manager</span>
+                                <span>Luxury Resort Executive</span>
+                                <span>International Hospitality Professional</span>
+                            </div>
+                        </div>
+
+                        <div class="course-actions">
+                            <a href="#contact" class="btn btn-gold">
+                                <i class="fas fa-file-signature"></i>
+                                Apply Now
+                            </a>
+                            <button class="btn btn-outline btn-learn" data-course="pgdhm">
+                                <i class="fas fa-info-circle"></i>
+                                Learn More
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         WHY CHOOSE OUR COURSES SECTION
+         ============================================ -->
+    <section class="why-courses-section" id="why-courses">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Our Advantages</span>
+                <h2 class="section-title">Why Choose <span class="gold-text">Our Courses</span></h2>
+                <p class="section-subtitle">Discover the unique advantages that make our programs the best choice for your hospitality career.</p>
+            </div>
+
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-box reveal">
+                    <div class="feature-icon-wrap">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>Industry Expert Faculty</h3>
+                    <p>Learn from seasoned hospitality professionals with decades of experience in luxury hotels and international chains.</p>
+                    <div class="feature-hover">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-box reveal">
+                    <div class="feature-icon-wrap">
+                        <i class="fas fa-hands"></i>
+                    </div>
+                    <h3>Practical Hospitality Training</h3>
+                    <p>Hands-on training in real-world scenarios with professional-grade equipment and live kitchen operations.</p>
+                    <div class="feature-hover">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-box reveal">
+                    <div class="feature-icon-wrap">
+                        <i class="fas fa-kitchen-set"></i>
+                    </div>
+                    <h3>Modern Kitchen & Bakery Labs</h3>
+                    <p>State-of-the-art training kitchens, bakery labs, and food production facilities for comprehensive culinary education.</p>
+                    <div class="feature-hover">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-box reveal">
+                    <div class="feature-icon-wrap">
+                        <i class="fas fa-plane-departure"></i>
+                    </div>
+                    <h3>International Internship Support</h3>
+                    <p>Guaranteed international internships with leading hotels in UAE, Singapore, Maldives, UK, and Europe.</p>
+                    <div class="feature-hover">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="feature-box reveal">
+                    <div class="feature-icon-wrap">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>100% Placement Assistance</h3>
+                    <p>Dedicated placement cell with a proven track record of 100% placement with top hospitality brands globally.</p>
+                    <div class="feature-hover">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="feature-box reveal">
+                    <div class="feature-icon-wrap">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Industry Exposure</h3>
+                    <p>Regular industry visits, guest lectures by hospitality leaders, and participation in national-level events.</p>
+                    <div class="feature-hover">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+
+                <!-- Feature 7 -->
+                <div class="feature-box reveal">
+                    <div class="feature-icon-wrap">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3>Personality Development</h3>
+                    <p>Comprehensive personality enhancement programs focusing on leadership, confidence, and professional etiquette.</p>
+                    <div class="feature-hover">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+
+                <!-- Feature 8 -->
+                <div class="feature-box reveal">
+                    <div class="feature-icon-wrap">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <h3>Communication Skills Training</h3>
+                    <p>Advanced English communication, public speaking, and business writing workshops for global workplace readiness.</p>
+                    <div class="feature-hover">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         PRACTICAL TRAINING SECTION
+         ============================================ -->
+    <section class="practical-section" id="practical">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Hands-On Learning</span>
+                <h2 class="section-title">Practical <span class="gold-text">Training</span></h2>
+                <p class="section-subtitle">Experience real-world hospitality operations through our immersive practical training modules.</p>
+            </div>
+
+            <div class="practical-grid">
+                <div class="practical-card large reveal">
+                    <div class="practical-image">
+                        <img src="assests/IMG_3930.jpeg" alt="Training Kitchens">
+                    </div>
+                    <div class="practical-overlay">
+                        <div class="practical-tag">Training</div>
+                        <h3>Professional Training Kitchens</h3>
+                        <p>Learn culinary arts in fully equipped commercial kitchens</p>
+                    </div>
+                </div>
+
+                <div class="practical-card reveal">
+                    <div class="practical-image">
+                        <img src="assests/IMG_3985.jpeg" alt="Culinary Practicals">
+                    </div>
+                    <div class="practical-overlay">
+                        <div class="practical-tag">Culinary</div>
+                        <h3>Culinary Practicals</h3>
+                    </div>
+                </div>
+
+                <div class="practical-card reveal">
+                    <div class="practical-image">
+                        <img src="assests/IMG_3877.jpeg" alt="Bakery Labs">
+                    </div>
+                    <div class="practical-overlay">
+                        <div class="practical-tag">House-keeping</div>
+                        <h3>House-Keeping Labs</h3>
+                    </div>
+                </div>
+
+                <div class="practical-card reveal">
+                    <div class="practical-image">
+                        <img src="assests/IMG_3990.jpeg" alt="Front Office Training">
+                    </div>
+                    <div class="practical-overlay">
+                        <div class="practical-tag">Front Office</div>
+                        <h3>Front Office Training</h3>
+                    </div>
+                </div>
+
+                <div class="practical-card reveal">
+                    <div class="practical-image">
+                        <img src="assests/WhatsApp Image 2026-05-29 at 6.36.15 PM.jpeg" alt="Hospitality Workshops">
+                    </div>
+                    <div class="practical-overlay">
+                        <div class="practical-tag">Workshop</div>
+                        <h3>Culinary Workshops</h3>
+                    </div>
+                </div>
+
+                <div class="practical-card large reveal">
+                    <div class="practical-image">
+                        <img src="assests/WhatsApp Image 2026-05-29 at 6.36.24 PM.jpeg" alt="Industrial Visits">
+                    </div>
+                    <div class="practical-overlay">
+                        <div class="practical-tag">Industry</div>
+                        <h3>Industrial Visits</h3>
+                        <p>Visit leading hotels and resorts for real-world exposure</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CAREER OPPORTUNITIES SECTION
+         ============================================ -->
+    <section class="careers-section" id="careers">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Career Paths</span>
+                <h2 class="section-title">Hospitality <span class="gold-text">Careers</span></h2>
+                <p class="section-subtitle">Explore the diverse career opportunities that await you after completing our hospitality programs.</p>
+            </div>
+
+            <div class="careers-grid">
+                <div class="career-card reveal">
+                    <div class="career-icon">
+                        <i class="fas fa-hotel"></i>
+                    </div>
+                    <h3>Hotel Manager</h3>
+                    <p>Oversee all hotel operations, manage staff, and ensure exceptional guest experiences at luxury properties worldwide.</p>
+                </div>
+
+                <div class="career-card reveal">
+                    <div class="career-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Chef</h3>
+                    <p>Create culinary masterpieces in fine dining restaurants, hotels, and international cruise lines as a professional chef.</p>
+                </div>
+
+                <div class="career-card reveal">
+                    <div class="career-icon">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <h3>Front Office Executive</h3>
+                    <p>Be the face of hospitality excellence, managing guest relations, reservations, and front desk operations.</p>
+                </div>
+
+                <div class="career-card reveal">
+                    <div class="career-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>Event Manager</h3>
+                    <p>Plan and execute weddings, corporate events, and luxury celebrations at premium venues and resorts.</p>
+                </div>
+
+                <div class="career-card reveal">
+                    <div class="career-icon">
+                        <i class="fas fa-ship"></i>
+                    </div>
+                    <h3>Cruise Hospitality Staff</h3>
+                    <p>Travel the world while working on luxury cruise lines, delivering world-class service to global travelers.</p>
+                </div>
+
+                <div class="career-card reveal">
+                    <div class="career-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <h3>Tourism Executive</h3>
+                    <p>Work with travel companies, tour operators, and tourism boards to create unforgettable travel experiences.</p>
+                </div>
+
+                <div class="career-card reveal">
+                    <div class="career-icon">
+                        <i class="fas fa-fire-burner"></i>
+                    </div>
+                    <h3>Food Production Manager</h3>
+                    <p>Manage kitchen operations, menu planning, and food quality control for restaurants and hotel chains.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FAQ SECTION
+         ============================================ -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Common Questions</span>
+                <h2 class="section-title">Frequently Asked <span class="gold-text">Questions</span></h2>
+                <p class="section-subtitle">Find answers to the most common questions about our courses and admissions.</p>
+            </div>
+
+            <div class="faq-grid">
+                <div class="faq-item reveal">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What is the eligibility criteria for the Diploma in Hotel Management?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>The Diploma in Hotel Management (DHM) requires candidates to have completed their 10th standard or Intermediate (12th) from a recognized board. There is no age limit, and students from any stream (Science, Commerce, or Arts) can apply. Basic English communication skills are preferred.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>How do I apply for admission?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>You can apply online through our website or visit our campus in person. The admission process includes filling out the application form, submitting required documents (10th/12th marksheet, ID proof, photographs), and a personal interview. Our admissions team will guide you through every step.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Does the college provide internship support?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we provide comprehensive internship support. All our programs include mandatory industrial training and internships with leading hotels, resorts, and hospitality brands. We also facilitate international internships in UAE, Singapore, Maldives, UK, and Europe through our global partnerships.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What are the placement opportunities after completing the course?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We have a 100% placement record. Our dedicated placement cell connects students with top hospitality brands including Marriott, Hilton, Taj, ITC, Oberoi, Hyatt, and many more. Opportunities include domestic placements, international placements, cruise line jobs, and resort management positions.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What is the duration of each course?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>All our diploma programs are 1-year duration programs. This includes classroom training, practical sessions, industrial visits, and internship placements. The academic year is divided into semesters with comprehensive assessments and hands-on projects.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Will I receive a recognized certification?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, all our courses are affiliated with recognized educational bodies and provide industry-recognized certifications. Upon successful completion, you will receive a diploma certificate that is accepted by leading hospitality brands across India and internationally. We are also ISO 9001:2015 certified.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CTA BANNER
+         ============================================ -->
+    <section class="cta-banner">
+        <div class="cta-pattern"></div>
+        <div class="container">
+            <div class="cta-content reveal">
+                <span class="cta-tag">Admissions Open 2024-25</span>
+                <h2>Begin Your Journey to a <span class="gold-text">World-Class Career</span></h2>
+                <p>Join SR College and transform your passion for hospitality into a successful global career. Limited seats available for the upcoming batch.</p>
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn btn-gold btn-lg">
+                        <i class="fas fa-file-signature"></i>
+                        Apply Now
+                    </a>
+                    <a href="#" class="btn btn-outline btn-lg" onclick="alert('Brochure download coming soon!'); return false;">
+                        <i class="fas fa-download"></i>
+                        Download Brochure
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         LOCATION / CONTACT SECTION
+         ============================================ -->
+    <section class="location-section" id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Get in Touch</span>
+                <h2 class="section-title">Contact <span class="gold-text">Us</span></h2>
+                <p class="section-subtitle">Reach out to us for admissions, course inquiries, or campus visits.</p>
+            </div>
+
+            <div class="location-grid">
+                <!-- Left: Contact Info -->
+                <div class="contact-info reveal">
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Address</h4>
+                                <p>SR College  of Hotel Management & Catering Technology,<br>20-22 Beside KDCC Bank,<br>Karimnagar Road, Huzurabad 505468</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Phone</h4>
+                               <p>+91 7997001116<br>+91 7997001117</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>Srchm.krmr@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Office Hours</h4>
+                                <p>Monday – Saturday: 9:00 AM – 6:00 PM<br>Sunday: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-section">
+                        <h4>Follow Us</h4>
+                        <div class="social-icons">
+                            </a>
+                            <a href="https://www.instagram.com/srcollegeofhotelmanagement_hzb/" class="social-icon" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/anush-reddy-bhoompally-752ba942/" class="social-icon" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="quick-links">
+                        <h4>Quick Links</h4>
+                        <div class="quick-links-grid">
+                            <a href="about.html">About College</a>
+                            <a href="#courses">Our Courses</a>
+                            <a href="placements.html">Placements</a>
+                            <a href="#practical">Practical Training</a>
+                            <a href="#careers">Careers</a>
+                            <a href="#faq">FAQs</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Map -->
+                <div class="location-map reveal">
+                    <div class="map-wrapper">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3790.0664201629565!2d79.39040517518409!3d18.20687128282688!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a3335b27cbcb47b%3A0xa18e5d175a810677!2sSR%20COLLEGE%20OF%20HOTEL%20MANAGEMENT!5e0!3m2!1sen!2sin!4v1779948936557!5m2!1sen!2sin" 
+                       width="600" height="450" 
+                       style="border:0;" allowfullscreen="" 
+                       loading="lazy" 
+                       referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <div class="map-card">
+                            <div class="map-card-icon">
+                                <i class="fas fa-map-pin"></i>
+                            </div>
+                            <div class="map-card-text">
+                                <h4>Visit Our Campus</h4>
+                                <p>HITEC City, Madhapur, Hyderabad</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <div class="logo-emblem">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-main">SR College </span>
+                            <span class="logo-sub">Hotel Management & Catering Technology</span>
+                        </div>
+                    </a>
+                    <p>Shaping future hospitality leaders with world-class education, practical training, and industry exposure since 2005.</p>
+                </div>
+
+                <div class="footer-divider"></div>
+
+                <div class="footer-bottom">
+                    <p>&copy; 2024 SR College  of Hotel Management & Catering Technology. All rights reserved.</p>
+                    <div class="footer-links">
+                        <a href="#">Privacy Policy</a>
+                        <span class="divider">|</span>
+                        <a href="#">Terms of Service</a>
+                        <span class="divider">|</span>
+                        <a href="#">Sitemap</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================
+         FLOATING BUTTONS
+         ============================================ -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <a href="https://wa.me/9381364877"class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with us</span>
+    </a>
+
+    <!-- External JS -->
+    <script src="script.js"></script>
+    <script src="courses.js"></script>
+</body>
+</html>

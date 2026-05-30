@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions 2026 |  SR College of Hotel Management</title>
+    <meta name="description" content="Admissions Open 2026 -  SR College of Hotel Management. Apply now for Diploma, Advanced Diploma & Post Graduation Diploma courses.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admissions.css">
+<base target="_blank">
+</head>
+<body>
+
+<!-- ============================================
+     PAGE LOADER
+     ============================================ -->
+<div class="page-loader" id="pageLoader">
+    <div class="loader-content">
+        <div class="loader-icon">🏨</div>
+        <div class="loader-text"> SR College</div>
+        <div class="loader-subtext">Admissions 2026</div>
+        <div class="loader-bar">
+            <div class="loader-progress"></div>
+        </div>
+    </div>
+</div>
+
+<!-- ============================================
+     NAVIGATION
+     ============================================ -->
+<nav class="navbar" id="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="nav-logo">
+            <div class="logo-emblem">
+                    <img src="assests/WhatsApp Image 2026-05-13 at 5.12.27 AM.jpeg" alt="College Logo" class="college-logo">
+                </div>
+            <div class="logo-text">
+                <span class="logo-main"> SR College</span>
+                <span class="logo-sub">Hotel Management College</span>
+            </div>
+        </a>
+
+       <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href=index.html class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href=about.html class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href=courses.html class="nav-link">Courses</a>
+                </li>
+                <li class="nav-item">
+                    <a href=placements.html class="nav-link">Placements</a>
+                </li>
+                <li class="nav-item">
+                    <a href=admissions.html class="nav-link">Admissions</a>
+                </li>
+            </ul>
+
+        <div class="nav-actions">
+            <a href="#inquiry" class="btn btn-gold">Apply Now</a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </div>
+</nav>
+
+<!-- ============================================
+     HERO SECTION
+     ============================================ -->
+<section class="hero admissions-hero" id="home">
+    <div class="hero-slider" id="heroSlider">
+            <div class="hero-slide active" style="background-image: url('assests/IMG_3860.jpeg');"></div>
+            <div class="hero-slide" style="background-image: url('assests/IMG_3987.jpeg');"></div>
+            <div class="hero-slide" style="background-image: url('assests/IMG_3989.jpeg');"></div>
+            <div class="hero-slide" style="background-image: url('assests/IMG_3984.jpeg');"></div>
+        </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-vignette"></div>
+
+    <div class="hero-content">
+        <div class="hero-badge">
+            <i class="fas fa-star"></i>
+            <span>Admissions Open for 2026</span>
+        </div>
+
+        <h1 class="hero-title">
+            Admissions Open
+            <span class="gold-text">2026</span>
+        </h1>
+
+        <p class="hero-subtitle">
+            Begin your journey into the world of luxury hospitality. Join  SR College and transform your passion into a prestigious career with global opportunities.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#inquiry" class="btn btn-gold btn-lg">
+                <i class="fas fa-paper-plane"></i>
+                Apply Now
+            </a>
+            <a href="#" class="btn btn-outline btn-lg" onclick="downloadBrochure(event)">
+                <i class="fas fa-download"></i>
+                Download Brochure
+            </a>
+        </div>
+
+        <!-- Hero Stats -->
+        <div class="hero-stats">
+            <div class="hero-stat">
+                <span class="stat-value" data-count="450">0</span>
+                <span class="stat-label">Students Enrolled</span>
+            </div>
+            <div class="hero-stat-divider"></div>
+            <div class="hero-stat">
+                <span class="stat-value" data-count="100">0</span>
+                <span class="stat-suffix">%</span>
+                <span class="stat-label">Placement Rate</span>
+            </div>
+            <div class="hero-stat-divider"></div>
+            <div class="hero-stat-divider"></div>
+            <div class="hero-stat">
+                <span class="stat-value" data-count="35">0</span>
+                <span class="stat-suffix">+</span>
+                <span class="stat-label">Hiring Partners</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Dots -->
+    <div class="hero-dots">
+        <button class="hero-dot active" aria-label="Slide 1"></button>
+        <button class="hero-dot" aria-label="Slide 2"></button>
+        <button class="hero-dot" aria-label="Slide 3"></button>
+    </div>
+
+    <!-- Scroll Indicator -->
+
+</section>
+
+<!-- ============================================
+     COURSES SECTION
+     ============================================ -->
+<section class="courses-section" id="courses">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-tag">Our Programs</span>
+            <h2 class="section-title">Courses We Offer</h2>
+            <p class="section-subtitle">Industry-aligned programs designed to shape world-class hospitality professionals</p>
+        </div>
+
+        <div class="courses-grid">
+            <!-- DHM Card -->
+            <div class="course-card reveal">
+                <div class="course-image">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Diploma in Hotel Management">
+                </div>
+                <div class="course-content">
+                    <div class="course-header">
+                        <h3>Diploma in Hotel Management</h3>
+                        <span class="course-code">DHM</span>
+                    </div>
+                    <p class="course-desc">A comprehensive foundation program covering front office operations, food & beverage service, housekeeping, and culinary basics.</p>
+
+                    <div class="course-meta">
+                        <div class="meta-item">
+                            <i class="fas fa-clock"></i>
+                            <span><strong>Duration:</strong> 1 Year</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span><strong>Eligibility:</strong> 10th / Intermediate</span>
+                        </div>
+                    </div>
+
+                    <div class="course-careers">
+                        <h4><i class="fas fa-briefcase"></i> Career Opportunities</h4>
+                        <div class="career-tags">
+                            <span>Front Office Associate</span>
+                            <span>F&B Service</span>
+                            <span>Housekeeping</span>
+                            <span>Guest Relations</span>
+                        </div>
+                    </div>
+
+                    <div class="course-actions">
+                        <a href="#inquiry" class="btn btn-gold" data-course="dhm">Apply Now</a>
+                        <button class="btn btn-outline btn-learn" data-course="dhm">Learn More</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ADHM Card -->
+            <div class="course-card reveal">
+                <div class="course-image">
+                    <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Advanced Diploma in Hotel Management">
+                </div>
+                <div class="course-content">
+                    <div class="course-header">
+                        <h3>Advanced Diploma in Hotel Management</h3>
+                        <span class="course-code">ADHM</span>
+                    </div>
+                    <p class="course-desc">Advanced curriculum with specialized training in luxury hospitality management, event planning, and international standards.</p>
+
+                    <div class="course-meta">
+                        <div class="meta-item">
+                            <i class="fas fa-clock"></i>
+                            <span><strong>Duration:</strong> 1 Year</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span><strong>Eligibility:</strong> Intermediate</span>
+                        </div>
+                    </div>
+
+                    <div class="course-careers">
+                        <h4><i class="fas fa-briefcase"></i> Career Opportunities</h4>
+                        <div class="career-tags">
+                            <span>Assistant Manager</span>
+                            <span>Event Coordinator</span>
+                            <span>Sales Executive</span>
+                            <span>Operations</span>
+                        </div>
+                    </div>
+
+                    <div class="course-actions">
+                        <a href="#inquiry" class="btn btn-gold" data-course="adhm">Apply Now</a>
+                        <button class="btn btn-outline btn-learn" data-course="adhm">Learn More</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PGDHM Card -->
+            <div class="course-card reveal">
+                <div class="course-image">
+                    <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Post Graduation Diploma in Hotel Management">
+                </div>
+                <div class="course-content">
+                    <div class="course-header">
+                        <h3>Post Graduation Diploma in Hotel Management</h3>
+                        <span class="course-code">PGDHM</span>
+                    </div>
+                    <p class="course-desc">Executive-level program focusing on strategic management, revenue optimization, and leadership in global hospitality enterprises.</p>
+
+                    <div class="course-meta">
+                        <div class="meta-item">
+                            <i class="fas fa-clock"></i>
+                            <span><strong>Duration:</strong> 1 Year</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span><strong>Eligibility:</strong> Any Graduation Degree</span>
+                        </div>
+                    </div>
+
+                    <div class="course-careers">
+                        <h4><i class="fas fa-briefcase"></i> Career Opportunities</h4>
+                        <div class="career-tags">
+                            <span>Hotel Manager</span>
+                            <span>Revenue Manager</span>
+                            <span>GM Trainee</span>
+                            <span>Consultant</span>
+                        </div>
+                    </div>
+
+                    <div class="course-actions">
+                        <a href="#inquiry" class="btn btn-gold" data-course="pgdhm">Apply Now</a>
+                        <button class="btn btn-outline btn-learn" data-course="pgdhm">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     ADMISSION PROCESS SECTION
+     ============================================ -->
+<section class="process-section" id="process">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-tag">How to Apply</span>
+            <h2 class="section-title">Admission Process</h2>
+            <p class="section-subtitle">Simple 5-step process to begin your hospitality career</p>
+        </div>
+
+        <div class="process-timeline">
+            <div class="process-line"></div>
+
+            <div class="process-step reveal" data-step="1">
+                <div class="process-icon-wrap">
+                    <div class="process-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <div class="process-number">01</div>
+                </div>
+                <div class="process-content">
+                    <h3>Application Form</h3>
+                    <p>Fill out the online application form with your personal and educational details.</p>
+                </div>
+            </div>
+
+            <div class="process-step reveal" data-step="2">
+                <div class="process-icon-wrap">
+                    <div class="process-icon">
+                        <i class="fas fa-folder-open"></i>
+                    </div>
+                    <div class="process-number">02</div>
+                </div>
+                <div class="process-content">
+                    <h3>Document Verification</h3>
+                    <p>Submit required documents for verification by our admissions team.</p>
+                </div>
+            </div>
+
+            <div class="process-step reveal" data-step="3">
+                <div class="process-icon-wrap">
+                    <div class="process-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <div class="process-number">03</div>
+                </div>
+                <div class="process-content">
+                    <h3>Counseling</h3>
+                    <p>Attend a personalized counseling session to discuss your career goals.</p>
+                </div>
+            </div>
+
+            <div class="process-step reveal" data-step="4">
+                <div class="process-icon-wrap">
+                    <div class="process-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <div class="process-number">04</div>
+                </div>
+                <div class="process-content">
+                    <h3>Fee Payment</h3>
+                    <p>Complete the fee payment through our secure payment gateway.</p>
+                </div>
+            </div>
+
+            <div class="process-step reveal" data-step="5">
+                <div class="process-icon-wrap">
+                    <div class="process-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <div class="process-number">05</div>
+                </div>
+                <div class="process-content">
+                    <h3>Enrollment</h3>
+                    <p>Receive your enrollment confirmation and welcome kit to start classes.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     REQUIRED DOCUMENTS SECTION
+     ============================================ -->
+<section class="documents-section" id="documents">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-tag">Documents Needed</span>
+            <h2 class="section-title">Required Documents</h2>
+            <p class="section-subtitle">Keep these documents ready for a smooth admission process</p>
+        </div>
+
+        <div class="documents-grid">
+            <div class="document-card reveal">
+                <div class="document-icon">
+                    <i class="fas fa-certificate"></i>
+                </div>
+                <h3>SSC / 10th Certificate</h3>
+                <p>Original and photocopies of your Secondary School Certificate</p>
+            </div>
+
+            <div class="document-card reveal">
+                <div class="document-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <h3>Intermediate Certificate</h3>
+                <p>10+2 or equivalent qualification certificate</p>
+            </div>
+
+            <div class="document-card reveal">
+                <div class="document-icon">
+                    <i class="fas fa-university"></i>
+                </div>
+                <h3>Graduation Certificates</h3>
+                <p>For PGDHM applicants - Degree certificate and marksheets</p>
+            </div>
+
+            <div class="document-card reveal">
+                <div class="document-icon">
+                    <i class="fas fa-id-card"></i>
+                </div>
+                <h3>Aadhaar Card</h3>
+                <p>Valid government-issued identity proof</p>
+            </div>
+
+            <div class="document-card reveal">
+                <div class="document-icon">
+                    <i class="fas fa-camera"></i>
+                </div>
+                <h3>Passport Photos</h3>
+                <p>Recent passport-size photographs (4 copies)</p>
+            </div>
+
+            <div class="document-card reveal">
+                <div class="document-icon">
+                    <i class="fas fa-file-signature"></i>
+                </div>
+                <h3>Transfer Certificate</h3>
+                <p>TC from your previous educational institution</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     WHY JOIN US SECTION
+     ============================================ -->
+<section class="why-join-section" id="why-join">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-tag">Our Advantages</span>
+            <h2 class="section-title">Why Join  SR College</h2>
+            <p class="section-subtitle">Discover what makes us the preferred choice for hospitality education</p>
+        </div>
+
+        <div class="why-join-grid">
+            <div class="why-join-card reveal">
+                <div class="why-join-icon">
+                    <i class="fas fa-hands"></i>
+                </div>
+                <h3>Practical Training</h3>
+                <p>Hands-on training in real-world hospitality environments with industry-standard equipment.</p>
+            </div>
+
+            <div class="why-join-card reveal">
+                <div class="why-join-icon">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <h3>Internship Opportunities</h3>
+                <p>Paid internships at leading 5-star hotels and luxury resorts across India.</p>
+            </div>
+
+            <div class="why-join-card reveal">
+                <div class="why-join-icon">
+                    <i class="fas fa-globe"></i>
+                </div>
+                <h3>International Placement Support</h3>
+                <p>Global placement assistance in UAE, Singapore, Maldives, Europe & cruise lines.</p>
+            </div>
+
+            <div class="why-join-card reveal">
+                <div class="why-join-icon">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                </div>
+                <h3>Experienced Faculty</h3>
+                <p>Learn from industry veterans with decades of experience in luxury hospitality.</p>
+            </div>
+
+            <div class="why-join-card reveal">
+                <div class="why-join-icon">
+                    <i class="fas fa-building"></i>
+                </div>
+                <h3>Modern Infrastructure</h3>
+                <p>State-of-the-art training kitchens, mock hotel rooms, and digital classrooms.</p>
+            </div>
+
+            <div class="why-join-card reveal">
+                <div class="why-join-icon">
+                    <i class="fas fa-award"></i>
+                </div>
+                <h3>100% Placement Assistance</h3>
+                <p>Dedicated placement cell ensuring every student gets multiple interview opportunities.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     ADMISSION INQUIRY FORM SECTION
+     ============================================ -->
+<section class="inquiry-section" id="inquiry">
+    <div class="container">
+        <div class="inquiry-wrapper">
+            <div class="inquiry-info reveal">
+                <span class="section-tag">Get in Touch</span>
+                <h2 class="section-title">Admission Inquiry</h2>
+                <p class="section-subtitle">Fill out the form below and our admissions team will contact you within 24 hours.</p>
+
+                <div class="inquiry-contacts">
+                    <div class="inquiry-contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Call Us</h4>
+                            <p>+91 7997001116<br>+91 7997001117</p>
+                        </div>
+                    </div>
+
+                    <div class="inquiry-contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Email Us</h4>
+                            <p>Srchm.krmr@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="inquiry-contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Visit Us</h4>
+                            <p>123 Hospitality Lane, City Center</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="inquiry-form-wrapper reveal">
+                <form class="inquiry-form" id="admissionForm" action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+                    <input type="hidden" name="subject" value="New Admission Inquiry -  SR College">
+                    <input type="hidden" name="from_name" value=" SR College Admissions">
+
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <div class="form-input-wrap">
+                            <i class="fas fa-user"></i>
+                            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="mobile">Mobile Number *</label>
+                            <div class="form-input-wrap">
+                                <i class="fas fa-phone-alt"></i>
+                                <input type="tel" id="mobile" name="mobile" placeholder="+91 98765 43210" required maxlength="15">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <div class="form-input-wrap">
+                                <i class="fas fa-envelope"></i>
+                                <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="course">Select Course *</label>
+                            <div class="form-input-wrap">
+                                <i class="fas fa-book"></i>
+                                <select id="course" name="course" required>
+                                    <option value="" disabled selected>Choose a course</option>
+                                    <option value="DHM">Diploma in Hotel Management (DHM)</option>
+                                    <option value="ADHM">Advanced Diploma in Hotel Management (ADHM)</option>
+                                    <option value="PGDHM">Post Graduation Diploma in Hotel Management (PGDHM)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="city">City *</label>
+                            <div class="form-input-wrap">
+                                <i class="fas fa-city"></i>
+                                <input type="text" id="city" name="city" placeholder="Your city" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message (Optional)</label>
+                        <div class="form-input-wrap textarea-wrap">
+                            <i class="fas fa-comment-alt"></i>
+                            <textarea id="message" name="message" rows="4" placeholder="Any specific questions or requirements..."></textarea>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-gold btn-submit" id="submitBtn">
+                        <span class="btn-text">
+                            <i class="fas fa-paper-plane"></i>
+                            Submit Application
+                        </span>
+                        <span class="btn-loader">
+                            <i class="fas fa-spinner fa-spin"></i>
+                            Submitting...
+                        </span>
+                    </button>
+                </form>
+
+                <!-- Success Message -->
+                <div class="form-message form-success" id="formSuccess">
+                    <div class="form-message-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>Application Submitted!</h3>
+                    <p>Thank you for your interest. Our admissions team will contact you within 24 hours.</p>
+                </div>
+
+                <!-- Error Message -->
+                <div class="form-message form-error" id="formError">
+                    <div class="form-message-icon">
+                        <i class="fas fa-exclamation-circle"></i>
+                    </div>
+                    <h3>Something went wrong!</h3>
+                    <p>Please try again or contact us directly.</p>
+                    <button class="btn btn-gold" onclick="resetForm()">Try Again</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     CAMPUS PREVIEW SECTION
+     ============================================ -->
+<section class="campus-preview-section" id="campus">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-tag">Campus Life</span>
+            <h2 class="section-title">Experience Our Campus</h2>
+            <p class="section-subtitle">Take a glimpse into world-class facilities and vibrant student life</p>
+        </div>
+
+        <div class="campus-gallery">
+            <div class="gallery-item large reveal" data-category="campus">
+                <img src="assests/e708d02a-8326-4c47-b252-b7fc88be08e0.jpeg" alt="Main Campus Building">
+                <div class="gallery-overlay">
+                    <span class="gallery-tag">Campus</span>
+                    <h4>Main Campus Building</h4>
+                </div>
+            </div>
+
+            <div class="gallery-item reveal" data-category="labs">
+                <img src="assests/IMG_3930.jpeg" alt="Culinary Lab">
+                <div class="gallery-overlay">
+                    <span class="gallery-tag">Labs</span>
+                    <h4>Culinary Training Lab</h4>
+                </div>
+            </div>
+
+            <div class="gallery-item reveal" data-category="activities">
+                <img src="assests/IMG_3884.jpeg" alt="Student Activities">
+                <div class="gallery-overlay">
+                    <span class="gallery-tag">Activities</span>
+                    <h4>Cultural Events</h4>
+                </div>
+            </div>
+
+            <div class="gallery-item reveal" data-category="campus">
+                <img src="assests/IMG_3984.jpeg" alt="Training Kitchen">
+                <div class="gallery-overlay">
+                    <span class="gallery-tag">Campus</span>
+                    <h4>Training Kitchen</h4>
+                </div>
+            </div>
+
+            <div class="gallery-item reveal" data-category="labs">
+                <img src="assests/IMG_3877.jpeg" alt="Mock Hotel Room">
+                <div class="gallery-overlay">
+                    <span class="gallery-tag">Labs</span>
+                    <h4>Mock Hotel Room</h4>
+                </div>
+            </div>
+
+           
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     CTA BANNER
+     ============================================ -->
+<section class="cta-banner">
+    <div class="cta-pattern"></div>
+    <div class="container">
+        <div class="cta-content reveal">
+            <span class="cta-tag">Limited Seats Available</span>
+            <h2>Secure Your Future in Hospitality</h2>
+            <p>Admissions for the 2026 batch are now open. Don't miss the opportunity to build a rewarding career in the world's fastest-growing industry.</p>
+            <div class="cta-buttons">
+                <a href="#inquiry" class="btn btn-gold btn-lg">
+                    <i class="fas fa-paper-plane"></i>
+                    Apply Now
+                </a>
+                <a href="tel:+919876543210" class="btn btn-outline btn-lg">
+                    <i class="fas fa-phone-alt"></i>
+                    Call Us
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     FOOTER
+     ============================================ -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo">
+                    <div class="logo-emblem">🏨</div>
+                    <div class="logo-text">
+                        <span class="logo-main"> SR College</span>
+                        <span class="logo-sub">Hotel Management College</span>
+                    </div>
+                </a>
+                <p>Shaping future hospitality leaders through world-class education, practical training, and global placement support since 2009.</p>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026  SR College of Hotel Management. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <span class="divider">|</span>
+                    <a href="#">Terms of Service</a>
+                    <span class="divider">|</span>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- ============================================
+     FLOATING BUTTONS
+     ============================================ -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<a href="https://wa.me/9381364877" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="whatsapp-tooltip">Chat with us</span>
+</a>
+
+<!-- ============================================
+     SCRIPTS
+     ============================================ -->
+<script src="script.js"></script>
+<script src="admissions.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,663 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premier Hotel Management & Catering Technology College in Hyderabad. World-class hospitality education with 100% placement assistance.">
+    <meta name="keywords" content="hotel management college, catering technology, hospitality education, Hyderabad, culinary arts, BHM, Telangana">
+    <meta name="author" content="SR College of Hotel Management">
+    <meta name="theme-color" content="#0a1628">
+    
+    <title>SR College of Hotel Management & Catering Technology | Hyderabad</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    
+    <!-- Page Loader -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-content">
+            <div class="loader-icon">
+                <i class="fas fa-hotel"></i>
+            </div>
+            <div class="loader-text">SR College</div>
+            <div class="loader-subtext">Hotel Management & Catering Technology</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <div class="logo-emblem">
+                    <img src="assests/WhatsApp Image 2026-05-13 at 5.12.27 AM.jpeg" alt="College Logo" class="college-logo">
+                </div>
+                <div class="logo-text">
+                    <span class="logo-main">SR College</span>
+                    <span class="logo-sub">Hotel Management</span>
+                </div>
+            </a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href=index.html class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href=about.html class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href=courses.html class="nav-link">Courses</a>
+                </li>
+                <li class="nav-item">
+                    <a href=placements.html class="nav-link">Placements</a>
+                </li>
+                <li class="nav-item">
+                    <a href=admissions.html class="nav-link">Admissions</a>
+                </li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-gold">
+                    <i class="fas fa-paper-plane"></i>
+                    Apply Now
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-slider" id="heroSlider">
+            <div class="hero-slide active" style="background-image: url('assests/IMG_3860.jpeg');"></div>
+            <div class="hero-slide" style="background-image: url('assests/IMG_3987.jpeg');"></div>
+            <div class="hero-slide" style="background-image: url('assests/IMG_3989.jpeg');"></div>
+            <div class="hero-slide" style="background-image: url('assests/IMG_3984.jpeg');"></div>
+        </div>
+        
+        <div class="hero-overlay"></div>
+        <div class="hero-vignette"></div>
+
+        <div class="hero-content">
+            <div class="hero-badge" data-aos="fade-down">
+                <i class="fas fa-award"></i>
+                <span>Your Future Our Commitment</span>
+            </div>
+            
+            <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200">
+                Shape Your Future in
+                <span class="gold-text">Hospitality Excellence</span>
+            </h1>
+            
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="400">
+                Transform your passion into a prestigious career with industry-leading education 
+                in hotel management, culinary arts, and hospitality operations. Experience 
+                world-class training in the heart of Hyderabad.
+            </p>
+            
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="600">
+                <a href="#contact" class="btn btn-gold btn-lg">
+                    <i class="fas fa-paper-plane"></i>
+                    Apply Now
+                </a>
+                <a href="courses.html" class="btn btn-outline btn-lg">
+                    <i class="fas fa-book-open"></i>
+                    Explore Courses
+                </a>
+            </div>
+
+            <div class="hero-stats" data-aos="fade-up" data-aos-delay="800">
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <span class="stat-value" data-count="1000">0</span>
+                    <span class="stat-label">Students Trained</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <span class="stat-value" data-count="100">0</span>
+                    <span class="stat-label">% Placement Rate</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <span class="stat-value" data-count="35+">0</span>
+                    <span class="stat-label">Industry Partners</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-scroll">
+            <div class="scroll-indicator">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
+            </div>
+        </div>
+
+        <div class="hero-dots" id="heroDots">
+            <button class="hero-dot active" data-slide="0" aria-label="Slide 1"></button>
+            <button class="hero-dot" data-slide="1" aria-label="Slide 2"></button>
+            <button class="hero-dot" data-slide="2" aria-label="Slide 3"></button>
+            <button class="hero-dot" data-slide="3" aria-label="Slide 4"></button>
+        </div>
+    </section>
+
+    <!-- Logo Strip / Partner Marquee -->
+    <section class="logo-strip">
+        <div class="logo-strip-header">
+            <span>Trusted By Leading Hospitality Brands</span>
+        </div>
+        <div class="marquee-container">
+            <div class="marquee-track" id="marqueeTrack">
+                <!-- First set -->
+                <div class="marquee-item">
+                    <div class="partner-logo">
+                        <i class="fas fa-hotel"></i>
+                        <span>Marriott</span>
+                    </div>
+                </div>
+                <div class="marquee-item">
+                    <div class="partner-logo">
+                        <i class="fas fa-hotel"></i>
+                        <span>Taj Hotels</span>
+                    </div>
+                </div>
+                <div class="marquee-item">
+                    <div class="partner-logo">
+                        <i class="fas fa-hotel"></i>
+                        <span>ITC Hotels</span>
+                    </div>
+                </div>
+                <div class="marquee-item">
+                    <div class="partner-logo">
+                        <i class="fas fa-hotel"></i>
+                        <span>Hyatt</span>
+                    </div>
+                </div>
+                <div class="marquee-item">
+                    <div class="partner-logo">
+                        <i class="fas fa-hotel"></i>
+                        <span>Radisson</span>
+                    </div>
+                </div>
+                <div class="marquee-item">
+                    <div class="partner-logo">
+                        <i class="fas fa-hotel"></i>
+                        <span>Oberoi</span>
+                    </div>
+                </div>
+                <div class="marquee-item">
+                    <div class="partner-logo">
+                        <i class="fas fa-hotel"></i>
+                        <span>Leela</span>
+                    </div>
+                </div>
+                <div class="marquee-item">
+                    <div class="partner-logo">
+                        <i class="fas fa-hotel"></i>
+                        <span>Accor</span>
+                    </div>
+                </div>
+                <!-- Duplicate set for seamless loop -->
+                <div class="marquee-item">
+                    <div class="partner-logo">
+                        <i class="fas fa-hotel"></i>
+                        <span>Marriott</span>
+                    </div>
+                </div>
+                <div class="marquee-item">
+                    <div class="partner-logo">
+                        <i class="fas fa-hotel"></i>
+                        <span>Taj Hotels</span>
+                    </div>
+                </div>
+                <div class="marquee-item">
+                    <div class="partner-logo">
+                        <i class="fas fa-hotel"></i>
+                        <span>ITC Hotels</span>
+                    </div>
+                </div>
+                <div class="marquee-item">
+                    <div class="partner-logo">
+                        <i class="fas fa-hotel"></i>
+                        <span>Hyatt</span>
+                    </div>
+                </div>
+                <div class="marquee-item">
+                    <div class="partner-logo">
+                        <i class="fas fa-hotel"></i>
+                        <span>Radisson</span>
+                    </div>
+                </div>
+                <div class="marquee-item">
+                    <div class="partner-logo">
+                        <i class="fas fa-hotel"></i>
+                        <span>Oberoi</span>
+                    </div>
+                </div>
+                <div class="marquee-item">
+                    <div class="partner-logo">
+                        <i class="fas fa-hotel"></i>
+                        <span>Leela</span>
+                    </div>
+                </div>
+                <div class="marquee-item">
+                    <div class="partner-logo">
+                        <i class="fas fa-hotel"></i>
+                        <span>Accor</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Hotel Management Section -->
+    <section class="why-hospitality" id="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Career Opportunities</span>
+                <h2 class="section-title">Why Choose <span class="gold-text">Hotel Management?</span></h2>
+                <p class="section-subtitle">Discover the limitless potential of a career in the world's fastest-growing industry</p>
+            </div>
+
+            <div class="hospitality-grid">
+                <div class="hospitality-card reveal">
+                    <div class="card-icon">
+                        <i class="fas fa-globe-americas"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Global Career Opportunities</h3>
+                        <p>Work in over 150 countries with internationally recognized qualifications. The hospitality industry offers unmatched global mobility for ambitious professionals.</p>
+                        <div class="card-stat">
+                            <span class="stat-number">150+</span>
+                            <span class="stat-desc">Countries with Job Opportunities</span>
+                        </div>
+                    </div>
+                    <div class="card-shine"></div>
+                </div>
+
+                <div class="hospitality-card reveal">
+                    <div class="card-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>High Industry Growth</h3>
+                        <p>The global hospitality market is projected to reach $5.8 trillion by 2027. India's tourism sector alone is growing at 6.8% annually, creating massive demand.</p>
+                        <div class="card-stat">
+                            <span class="stat-number">$5.8T</span>
+                            <span class="stat-desc">Market Size by 2027</span>
+                        </div>
+                    </div>
+                    <div class="card-shine"></div>
+                </div>
+
+                <div class="hospitality-card reveal">
+                    <div class="card-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Luxury Hotel Industry</h3>
+                        <p>India's luxury hotel segment is expanding rapidly with brands like Taj, Oberoi, and Marriott opening 200+ new properties, creating premium career paths.</p>
+                        <div class="card-stat">
+                            <span class="stat-number">200+</span>
+                            <span class="stat-desc">New Luxury Properties</span>
+                        </div>
+                    </div>
+                    <div class="card-shine"></div>
+                </div>
+
+                <div class="hospitality-card reveal">
+                    <div class="card-icon">
+                        <i class="fas fa-plane-departure"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Travel & Tourism Boom</h3>
+                        <p>With India's tourism growing exponentially, opportunities in airlines, cruise lines, travel agencies, and destination management are at an all-time high.</p>
+                        <div class="card-stat">
+                            <span class="stat-number">30M+</span>
+                            <span class="stat-desc">Annual Tourist Arrivals</span>
+                        </div>
+                    </div>
+                    <div class="card-shine"></div>
+                </div>
+
+                <div class="hospitality-card reveal">
+                    <div class="card-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Entrepreneurship</h3>
+                        <p>Start your own restaurant, catering business, or hotel consultancy. The F&B industry in India is valued at $50 billion with immense startup potential.</p>
+                        <div class="card-stat">
+                            <span class="stat-number">$50B</span>
+                            <span class="stat-desc">F&B Industry Value</span>
+                        </div>
+                    </div>
+                    <div class="card-shine"></div>
+                </div>
+
+                <div class="hospitality-card reveal">
+                    <div class="card-icon">
+                        <i class="fas fa-hand-holding-usd"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Attractive Salaries</h3>
+                        <p>Entry-level managers earn 4-6 LPA, while experienced professionals at luxury hotels command 15-30 LPA plus international perks and benefits.</p>
+                        <div class="card-stat">
+                            <span class="stat-number">15-30</span>
+                            <span class="stat-desc">LPA for Senior Roles</span>
+                        </div>
+                    </div>
+                    <div class="card-shine"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-us" id="features">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Our Advantages</span>
+                <h2 class="section-title">Why <span class="gold-text">SR College?</span></h2>
+                <p class="section-subtitle">Experience excellence in hospitality education with our world-class facilities and industry connections</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-box reveal">
+                    <div class="feature-icon-wrap">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>Experienced Faculty</h3>
+                    <p>Learn from industry veterans with 15+ years of experience at Taj, Marriott, and Oberoi. Our faculty includes certified master chefs and F&B directors.</p>
+                    <div class="feature-hover">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+
+                <div class="feature-box reveal">
+                    <div class="feature-icon-wrap">
+                        <i class="fas fa-fire-burner"></i>
+                    </div>
+                    <h3>Practical Kitchen Labs</h3>
+                    <p>Train in commercial-grade kitchens equipped with latest appliances. Separate labs for bakery, confectionery, Indian, continental, and molecular gastronomy.</p>
+                    <div class="feature-hover">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+
+                <div class="feature-box reveal">
+                    <div class="feature-icon-wrap">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Internship Opportunities</h3>
+                    <p>Mandatory 6-month internships at 5-star properties. Partner hotels include ITC, Hyatt, Radisson, and international cruise lines for global exposure.</p>
+                    <div class="feature-hover">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+
+                <div class="feature-box reveal">
+                    <div class="feature-icon-wrap">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3>Industry Exposure</h3>
+                    <p>Regular industrial visits, guest lectures by celebrity chefs, and participation in national culinary competitions like IFCA and Culinary Challenge.</p>
+                    <div class="feature-hover">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+
+                <div class="feature-box reveal">
+                    <div class="feature-icon-wrap">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Placement Assistance</h3>
+                    <p>Dedicated placement cell with 100% assistance. Pre-placement training, mock interviews, resume building, and direct campus recruitment by top brands.</p>
+                    <div class="feature-hover">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+
+                <div class="feature-box reveal">
+                    <div class="feature-icon-wrap">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Modern Infrastructure</h3>
+                    <p>Smart classrooms, digital library, mock hotel rooms, training restaurants, and advanced computer labs with hospitality management software.</p>
+                    <div class="feature-hover">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Counter Section -->
+    <section class="stats-section">
+        <div class="stats-bg"></div>
+        <div class="stats-overlay"></div>
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-box reveal">
+                    <div class="stat-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <span class="stat-number" data-count="1000">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Students Trained</span>
+                </div>
+                <div class="stat-box reveal">
+                    <div class="stat-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <span class="stat-number" data-count="100">0</span>
+                    <span class="stat-suffix">%</span>
+                    <span class="stat-label">Placement Rate</span>
+                </div>
+                <div class="stat-box reveal">
+                    <div class="stat-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <span class="stat-number" data-count="35">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Recruiting Partners</span>
+                </div>
+                <div class="stat-box reveal">
+                    <div class="stat-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <span class="stat-number" data-count="25">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Awards Won</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+        <div class="cta-content reveal">
+            <span class="cta-tag">Admissions Open 2026</span>
+            <h2>Begin Your Journey to <span class="gold-text">Excellence</span></h2>
+            <p>Limited seats available for the upcoming academic year. Apply now and secure your future in the world's most exciting industry.</p>
+            <div class="cta-buttons">
+                <a href="admissions.html" class="btn btn-gold btn-lg">
+                    <i class="fas fa-paper-plane"></i>
+                    Apply Now
+                </a>
+                <a href="tel:+91 9381364877" class="btn btn-outline btn-lg">
+                    <i class="fas fa-phone"></i>
+                    Call Us
+                </a>
+            </div>
+        </div>
+        <div class="cta-pattern"></div>
+    </section>
+
+    <!-- Location / Contact Section -->
+    <section class="location-section" id="contact">
+        <div class="container">
+            <div class="location-grid">
+                <div class="location-info reveal">
+                    <div class="section-header left-align">
+                        <span class="section-tag">Get in Touch</span>
+                        <h2 class="section-title">Visit Our <span class="gold-text">Campus</span></h2>
+                        <p class="section-subtitle">Experience our world-class facilities firsthand. Schedule a campus tour today.</p>
+                    </div>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Address</h4>
+                                <p>SR College of Hotel Management & Catering Technology,<br>20-22 Beside KDCC Bank,<br>Karimnagar Road, Huzurabad 505468</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Phone</h4>
+                                <p>+91 7997001116<br>+91 7997001117</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>Srchm.krmr@gmail.com
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Office Hours</h4>
+                                <p>Monday - Saturday<br>9:00 AM - 6:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-section">
+                        <h4>Follow Us</h4>
+                        <div class="social-icons">
+                            </a>
+                            <a href="https://www.instagram.com/srcollegeofhotelmanagement_hzb/" class="social-icon" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/anush-reddy-bhoompally-752ba942/" class="social-icon" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="quick-links">
+                        <h4>Quick Links</h4>
+                        <div class="quick-links-grid">
+                            <a href="#about">About Us</a>
+                            <a href="#courses">Programs</a>
+                            <a href="#placements">Placements</a>
+                            <a href="#gallery">Gallery</a>
+                            <a href="#faculty">Faculty</a>
+                            <a href="#">Admissions</a>
+                            <a href="#">Fee Structure</a>
+                            <a href="#">Brochure</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="location-map reveal">
+                    <div class="map-wrapper">
+                       <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3790.0664201629565!2d79.39040517518409!3d18.20687128282688!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a3335b27cbcb47b%3A0xa18e5d175a810677!2sSR%20COLLEGE%20OF%20HOTEL%20MANAGEMENT!5e0!3m2!1sen!2sin!4v1779948936557!5m2!1sen!2sin" 
+                       width="600" height="450" 
+                       style="border:0;" allowfullscreen="" 
+                       loading="lazy" 
+                       referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="map-card">
+                        <div class="map-card-icon">
+                            <i class="fas fa-location-arrow"></i>
+                        </div>
+                        <div class="map-card-text">
+                            <h4>Kakatiya colony, Huzurabad,</h4>
+                            <p>Telangana 505468</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <div class="logo-emblem">
+                            <i class="fas fa-hotel"></i>
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-main">SR College</span>
+                            <span class="logo-sub">Hotel Management & Catering Technology</span>
+                        </div>
+                    </a>
+                    <p>Shaping the future of hospitality professionals through excellence in education, practical training, and industry partnerships since 2010.</p>
+                </div>
+                
+                <div class="footer-divider"></div>
+                
+                <div class="footer-bottom">
+                    <p> 2026 SR College of Hotel Management & Catering Technology. All Rights Reserved.</p>
+                    <div class="footer-links">
+                        <a href="#">Privacy Policy</a>
+                        <span class="divider">|</span>
+                        <a href="#">Terms of Service</a>
+                        <span class="divider">|</span>
+                        <a href="#">Sitemap</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <a href="https://wa.me/9381364877" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with us</span>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
